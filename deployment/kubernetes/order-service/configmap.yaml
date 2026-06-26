@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: order-service-config
+  namespace: microservices
+  labels:
+    app: order-service
+    tier: backend
+data:
+  ASPNETCORE_ENVIRONMENT: "Production"
+  ServiceName: "OrderService"
+  ServiceBus__OrderTopic: "orders/order-events"
+  ServiceBus__InventoryTopic: "inventory/inventory-events"
+  CosmosDb__Database: "MicroserviceDb"
+  Logging__LogLevel__Default: "Information"
+  Logging__LogLevel__Microsoft: "Warning"
+  Logging__LogLevel__System: "Warning"
