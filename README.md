@@ -1,0 +1,1 @@
+# microservice-dotnet10-azure
